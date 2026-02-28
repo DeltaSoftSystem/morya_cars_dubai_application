@@ -1,0 +1,91 @@
+body,.form-control, label,.btn-link,.card-header{
+    color: #eac240 !important;
+
+}
+.content-wrapper, .bg-img{
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.btn-gold,.bg-gold, .dark-mode .bg-gold{
+    background: #eac240 !important;
+    color: #343a40 !important;
+}
+
+.btn-gold:hover{
+    background: goldenrod !important;
+}
+
+
+a,.text-gold{
+    color: #eac240;
+}
+
+input[type=checkbox] {
+     cursor: pointer;
+     font-size: 12px;
+  }
+
+ input[type=checkbox]:after {
+  content: " ";
+  background-color: #eac240;
+  display: inline-block;
+  visibility: visible;
+ }
+
+ input[type=checkbox]:checked:after {
+   content: "\2714";
+ }
+
+ @media only screen and (min-width: 768px){
+    .ml-250{
+        margin-left: 250px;
+    }
+ }
+
+ .car-list{
+    width: 100%; 
+    height: 150px;
+    /*opacity: 0.4;*/
+}
+.car-list:hover{
+    opacity: 0.8;
+}
+
+.content,.login-bg{
+    background: url('../dist/img/g_logo.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 20%;
+}
+.dark-mode .card{
+    opacity: 0.9;
+}
+
+.text-danger{
+    color: #ff4254;
+}
+.text-bold{
+    font-weight: bold;
+}
+
+.dark-mode .btn-light{
+    background-color: #363c42 !important;
+    border-color: #687179 !important;
+}
+.dark-mode .btn-light:hover {
+    color: #e9bd39 !important;
+}
+.dark-mode .btn-light {
+    color: #e9bd39 !important;
+}
+@media print {
+    .hidden-print {
+      display: none !important;
+    }
+  }
+  
+  
+.text-success{
+    color: #50e772 !important;
+}
